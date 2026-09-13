@@ -1,25 +1,26 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Sumit+Kumar;Python+Full+Stack+Developer;Django+Specialist;DSA+Practitioner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sumit+Kumar;Python+Full+Stack+Developer;Django+Specialist;Daily+DSA+Practitioner" alt="Typing SVG" />
 </div>
 
+<br>
+
+<img align="right" alt="Coding" width="360" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
+
+### About Me
+
+- BCA Graduate — MIT Meerut, CCS University (2023–2026)
+- Python Full Stack Intern at QSpiders, Noida
+- Built 3 projects — SumitConnect, Finance Tracker, Portfolio
+- Solving 1-2 DSA problems daily on LeetCode using Python
+- Currently leveling up in Django REST Framework and DSA
+- Based in Delhi, India
+- Reach me at sumitkumar9867832@gmail.com
+
+<br clear="right"/>
+
 ---
 
-<img align="right" alt="Coding" width="380" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
-
-### 👨‍💻 About Me
-
-- 🎓 **BCA Graduate** — MIT Meerut, CCS University (2023–2026)
-- 💼 **Python Full Stack Intern** at QSpiders, Noida
-- 🚀 Built 4 projects — SumitConnect, FinDjango, Finance Tracker, Portfolio
-- 📊 Solving 1-2 DSA problems daily on LeetCode using Python
-- 🌱 Currently leveling up in **Django REST Framework** and **DSA**
-- 📧 Reach me at **sumitkumar9867832@gmail.com**
-- 🔗 Connect on [LinkedIn](https://linkedin.com/in/sumit-fullstack)
-- 📍 Based in **Delhi, India**
-
----
-
-### ⚡ Tech Stack
+### Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -34,85 +35,63 @@
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">SumitConnect</h3>
-      <p align="center">
-        <a href="https://sumitconnect.onrender.com" target="_blank">
-          <img src="https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge" />
-        </a>
-        <a href="https://github.com/sumitkumar98313/SumitConnect" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github" />
-        </a>
-      </p>
-      <p>A full-featured social media web app built with Django. Features user authentication, post feed, follow system, likes, and profile management. Deployed on Render.</p>
-      <p><strong>Stack:</strong> Python, Django, SQLite3, HTML5, CSS3</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">FinDjango</h3>
-      <p align="center">
-        <a href="https://github.com/sumitkumar98313/FinDjango" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github" />
-        </a>
-      </p>
-      <p>A Django-based personal finance tracker with dashboard charts, transaction filtering, monthly reports, CSV export, and budget tracking. Deployed on Render.</p>
-      <p><strong>Stack:</strong> Python, Django, SQLite3, Chart.js, HTML5, CSS3</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Finance Tracker</h3>
-      <p align="center">
-        <a href="https://sumitkumar98313.github.io/finance-tracker" target="_blank">
-          <img src="https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge" />
-        </a>
-        <a href="https://github.com/sumitkumar98313/finance-tracker" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github" />
-        </a>
-      </p>
-      <p>A client-side finance tracker built with pure JavaScript and Chart.js. Real-time income and expense tracking with dynamic visualisations. Hosted on GitHub Pages.</p>
-      <p><strong>Stack:</strong> HTML5, CSS3, JavaScript, Chart.js</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">Portfolio</h3>
-      <p align="center">
-        <a href="https://sumitkumar98313.github.io/portfolio" target="_blank">
-          <img src="https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge" />
-        </a>
-        <a href="https://github.com/sumitkumar98313/portfolio" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github" />
-        </a>
-      </p>
-      <p>Personal developer portfolio with dark blue theme, typing animation, animated skill bars, and project showcase. Fully responsive. Hosted on GitHub Pages.</p>
-      <p><strong>Stack:</strong> HTML5, CSS3, JavaScript</p>
-    </td>
-  </tr>
-</table>
+**SumitConnect — Django Social Media Web App**
+
+A full-featured social media platform with user authentication, post feed, follow system, likes, and profile management. Deployed on Render.
+
+Stack: Python, Django, SQLite3, HTML5, CSS3
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=flat-square)](https://sumitconnect.onrender.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/sumitkumar98313/SumitConnect)
 
 ---
 
-### 📊 DSA Practice
+**Finance Tracker — Client Side Web App**
+
+A zero-backend personal finance tracker built with pure JavaScript and Chart.js. Real-time income and expense tracking with dynamic visualisations. Hosted on GitHub Pages.
+
+Stack: HTML5, CSS3, JavaScript, Chart.js
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=flat-square)](https://sumitkumar98313.github.io/finance-tracker)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/sumitkumar98313/finance-tracker)
+
+---
+
+**Portfolio — Personal Developer Portfolio**
+
+Personal developer portfolio with dark blue theme, typing animation, animated skill bars, and project showcase. Fully responsive. Hosted on GitHub Pages.
+
+Stack: HTML5, CSS3, JavaScript
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=flat-square)](https://sumitkumar98313.github.io/portfolio)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/sumitkumar98313/portfolio)
+
+---
+
+### DSA Practice
 
 ![Platform](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-70-brightgreen?style=for-the-badge)
 
-Solving 1-2 DSA problems daily on LeetCode using Python and pushing solutions to GitHub.
+Solving 1-2 DSA problems daily on LeetCode using Python and pushing clean solutions to GitHub.
 
-**Topics covered:** Arrays, Stack/Queue
+Topics covered: Arrays, Strings, Linked List, Stack/Queue, Binary Search, Trees, Graphs, Dynamic Programming
 
-➡️ [View DSA Repository](https://github.com/sumitkumar98313/dsa-with-python)
+[View DSA Repository](https://github.com/sumitkumar98313/dsa-with-python)
 
 ---
 
-### 📈 GitHub Stats
+### GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sumitkumar98313&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sumitkumar98313&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sumitkumar98313&theme=tokyonight&hide_border=true" width="48%" />
 </div>
+
+<br>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumitkumar98313&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
@@ -120,13 +99,15 @@ Solving 1-2 DSA problems daily on LeetCode using Python and pushing solutions to
 
 ---
 
-### 📈 Contribution Graph
+### Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sumitkumar98313&theme=tokyo-night&hide_border=true&area=true)
+<div align="center">
+  <img src="https://ghchart.rshah.org/6C63FF/sumitkumar98313" alt="Sumit Kumar GitHub Contribution Chart" width="100%" />
+</div>
 
 ---
 
-### 🔗 Let's Connect
+### Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sumit-fullstack)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumitkumar9867832@gmail.com)
@@ -138,5 +119,5 @@ Solving 1-2 DSA problems daily on LeetCode using Python and pushing solutions to
 <div align="center">
   <i>"Code is like humor. When you have to explain it, it's bad." — Cory House</i>
   <br><br>
-  ⭐ If you like my work, consider starring my repos!
+  If you like my work, consider starring my repos!
 </div>
